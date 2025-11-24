@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cipher's Command Deck</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="status-rail">
+      <div class="portrait" aria-label="Cipher portrait">
+        <div class="portrait-ring" id="inspiration-ring"></div>
+        <img id="portrait-image" src="" alt="Cipher portrait" />
+      </div>
+      <div class="identity">
+        <h1 id="character-name"></h1>
+        <p id="character-meta"></p>
+      </div>
+      <button class="inspiration" id="inspiration-toggle" role="switch" aria-checked="false">
+        <span class="label">Inspiration</span>
+        <span class="indicator">●</span>
+      </button>
+      <div class="conditions" id="condition-list"></div>
+      <div class="tactical-stances" id="stance-buttons"></div>
+    </header>
+
+    <main class="layout">
+      <aside class="vitals-spine">
+        <section class="panel hp-panel">
+          <header>Vital Status</header>
+          <div class="hp-bar" aria-label="Hit Points">
+            <div class="hp-bar-core" id="hp-core"></div>
+            <div class="hp-bar-temp" id="hp-temp"></div>
+            <span class="hp-text" id="hp-text"></span>
+          </div>
+          <div class="proficiency" id="proficiency"></div>
+        </section>
+
+        <section class="panel slots-panel">
+          <header>Spell Slots</header>
+          <ul class="slot-list" id="spell-slots"></ul>
+        </section>
+
+        <section class="panel abilities-panel">
+          <header>Limited Abilities</header>
+          <div id="limited-abilities"></div>
+        </section>
+
+        <section class="panel rest-panel">
+          <header>Rest Control</header>
+          <button class="rest short" data-rest="short">Short Rest</button>
+          <button class="rest long" data-rest="long">Long Rest</button>
+        </section>
+      </aside>
+
+      <section class="action-stack" id="action-stack"></section>
+
+      <aside class="narrative-feed">
+        <div class="tabs" id="log-tabs"></div>
+        <section class="log" id="log-entries"></section>
+        <footer class="chat-input">
+          <input type="text" id="chat-input" placeholder="Type command: e.g. 'cast hellish rebuke on goblin'" />
+          <button id="chat-send">Send</button>
+        </footer>
+      </aside>
+    </main>
+
+    <footer class="dice-footer">
+      <div class="roll-modes" id="roll-modes"></div>
+      <div class="dice-tray" id="dice-tray"></div>
+      <div class="history" id="roll-history"></div>
+    </footer>
+  </div>
+
+  <script src="mock-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arcane War Room</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="war-room">
+    <header class="panorama">
+      <div class="crest">
+        <div class="portrait-frame">
+          <img id="war-room-portrait" src="" alt="Cipher" />
+        </div>
+        <div class="nameplate">
+          <h1 id="war-room-name"></h1>
+          <p id="war-room-meta"></p>
+        </div>
+      </div>
+      <div class="momentum">
+        <span>Momentum Flow</span>
+        <div class="arc">
+          <div class="pulse" id="momentum-pulse"></div>
+        </div>
+        <small id="momentum-caption"></small>
+      </div>
+      <div class="conditions" id="war-room-conditions"></div>
+    </header>
+
+    <main class="chamber">
+      <section class="dais">
+        <div class="dais-floor" id="dais-floor">
+          <div class="dais-core">
+            <div class="glyph" id="dais-glyph"></div>
+            <div class="roll-result" id="dais-roll"></div>
+          </div>
+        </div>
+      </section>
+
+      <aside class="ledger">
+        <header>
+          <h2>Warlock's Ledger</h2>
+          <div class="filters" id="ledger-filters"></div>
+          <div class="search">
+            <input type="text" id="ledger-search" placeholder="Query: show fire damage" />
+          </div>
+        </header>
+        <section class="entries" id="ledger-entries"></section>
+      </aside>
+    </main>
+
+    <footer class="resource-dock">
+      <section class="vials" id="resource-vials"></section>
+      <section class="rest-glyphs" id="rest-glyphs"></section>
+      <section class="orb-console">
+        <div class="orb" id="adv-orb"></div>
+        <div class="dice-panel" id="dice-panel"></div>
+        <div class="chat-incantation">
+          <input type="text" id="incantation-input" placeholder="Incantation: 'Invoke Eldritch Blast'" />
+        </div>
+      </section>
+    </footer>
+  </div>
+
+  <script src="mock-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
